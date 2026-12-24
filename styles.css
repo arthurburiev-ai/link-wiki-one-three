@@ -301,6 +301,11 @@ button.link:disabled::before { display: none; }
   .backdrop { background-position: center 60%; }
 }
 
+@media (max-width: 360px) {
+  .link__label strong { font-size: 0.875rem; }
+  .availability { font-size: 0.6875rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }

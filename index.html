@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#061614" />
+    <title>Wicky — links</title>
+    <link rel="preload" href="assets/model.png?v=4936453f" as="image" />
+    <link rel="stylesheet" href="styles.css?v=emerald-1" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="backdrop" aria-hidden="true"></div>
+
+      <section class="card" aria-labelledby="profile-name">
+        <p class="eyebrow">official links</p>
+        <div class="name-row">
+          <h1 id="profile-name">Wicky</h1>
+          <span class="verified" aria-label="Verified account">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 1.25c1.25 0 2.08 2.45 3.24 2.77 1.2.33 3-1.55 4.02-.84 1.03.71.08 3.18.79 4.21.72 1.04 3.36.54 3.69 1.74.33 1.18-1.92 2.46-1.92 3.72 0 1.27 2.25 2.54 1.92 3.74-.33 1.19-2.97.69-3.69 1.73-.71 1.03.24 3.5-.79 4.21-1.02.71-2.82-1.17-4.02-.84-1.16.32-1.99 2.77-3.24 2.77s-2.08-2.45-3.24-2.77c-1.2-.33-3 1.55-4.02.84-1.03-.71-.08-3.18-.79-4.21-.72-1.04-3.36-.54-3.69-1.73-.33-1.2 1.92-2.47 1.92-3.74 0-1.26-2.25-2.54-1.92-3.72.33-1.2 2.97-.7 3.69-1.74.71-1.03-.24-3.5.79-4.21 1.02-.71 2.82 1.17 4.02.84C9.92 3.7 10.75 1.25 12 1.25Z" />
+              <path class="verified__check" d="m7.8 12.3 2.6 2.6 5.8-6" />
+            </svg>
+          </span>
+        </div>
+        <p class="online-status"><span class="online-dot" aria-hidden="true"></span>Online now</p>
+        <p class="intro">Waiting for you to say hi</p>
+
+        <nav class="links" aria-label="Social links">
+          <button class="link link--telegram" type="button" disabled>
+            <span class="link__label">
+              <strong>My private Telegram</strong>
+              <small>News &amp; chat</small>
+            </span>
+            <span class="availability">Coming soon</span>
+          </button>
+        </nav>
+
+        <p class="footer">© <span id="year"></span> Wicky</p>
+      </section>
+    </main>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
