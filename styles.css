@@ -1,10 +1,10 @@
 :root {
   color-scheme: dark;
-  --cream: #f4fffb;
-  --muted: rgba(216, 242, 234, 0.88);
-  --glass: rgba(5, 31, 29, 0.77);
-  --line: rgba(144, 246, 208, 0.27);
-  --accent: #99f0ce;
+  --cream: #fff7fc;
+  --muted: rgba(255, 226, 242, 0.92);
+  --glass: rgba(61, 8, 39, 0.76);
+  --line: rgba(255, 147, 208, 0.38);
+  --accent: #ffabd9;
 }
 
 * { box-sizing: border-box; }
@@ -14,7 +14,7 @@ html, body { min-height: 100%; }
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
-  background: #061614;
+  background: #200916;
   color: var(--cream);
 }
 
@@ -42,8 +42,8 @@ body {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(3, 16, 17, 0.08) 20%, rgba(4, 20, 20, 0.5) 48%, rgba(2, 15, 16, 0.94) 100%),
-    linear-gradient(90deg, rgba(4, 20, 20, 0.52), transparent 65%);
+    linear-gradient(180deg, rgba(22, 5, 15, 0.08) 20%, rgba(28, 5, 20, 0.5) 48%, rgba(21, 3, 15, 0.94) 100%),
+    linear-gradient(90deg, rgba(28, 5, 20, 0.52), transparent 65%);
 }
 
 .card {
@@ -140,7 +140,7 @@ h1 {
   padding: 0.8rem 1rem;
   border: 1px solid var(--line);
   border-radius: 1rem;
-  background: rgba(16, 94, 79, 0.32);
+  background: rgba(151, 19, 90, 0.32);
   color: var(--cream);
   text-decoration: none;
   transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
@@ -148,8 +148,8 @@ h1 {
 
 .link:hover, .link:focus-visible {
   transform: translateY(-2px);
-  border-color: rgba(169, 255, 216, 0.58);
-  background: rgba(9, 109, 94, 0.46);
+  border-color: rgba(255, 182, 222, 0.58);
+  background: rgba(175, 21, 102, 0.46);
 }
 
 .link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -157,10 +157,10 @@ h1 {
 .link--telegram {
   position: relative;
   overflow: hidden;
-  border-color: rgba(142, 250, 208, 0.58);
-  background: linear-gradient(110deg, rgba(5, 86, 72, 0.76), rgba(23, 140, 107, 0.6), rgba(5, 86, 72, 0.76));
+  border-color: rgba(255, 147, 210, 0.76);
+  background: linear-gradient(110deg, rgba(159, 10, 91, 0.85), rgba(221, 33, 126, 0.78), rgba(159, 10, 91, 0.85));
   background-size: 220% 100%;
-  box-shadow: 0 0 0.9rem rgba(47, 222, 169, 0.24), inset 0 0 1.2rem rgba(154, 255, 216, 0.12);
+  box-shadow: 0 0 0.9rem rgba(255, 52, 155, 0.24), inset 0 0 1.2rem rgba(255, 170, 219, 0.12);
   animation: telegram-glow 3s ease-in-out infinite;
 }
 
@@ -176,8 +176,8 @@ h1 {
 .link--telegram > * { position: relative; }
 
 .link--telegram:hover, .link--telegram:focus-visible {
-  background: linear-gradient(110deg, rgba(3, 99, 80, 0.7), rgba(26, 142, 112, 0.62), rgba(3, 99, 80, 0.7));
-  box-shadow: 0 0 1.4rem rgba(65, 236, 188, 0.52), inset 0 0 1.4rem rgba(166, 255, 217, 0.18);
+  background: linear-gradient(110deg, rgba(165, 14, 97, 0.93), rgba(220, 44, 131, 0.88), rgba(165, 14, 97, 0.93));
+  box-shadow: 0 0 1.4rem rgba(255, 67, 163, 0.52), inset 0 0 1.4rem rgba(255, 182, 223, 0.18);
 }
 
 .link__arrow {
@@ -192,7 +192,7 @@ h1 {
 
 .footer {
   margin: 1.6rem 0 0;
-  color: rgba(213, 241, 232, 0.68);
+  color: rgba(252, 211, 234, 0.76);
   font-size: 0.68rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -204,8 +204,8 @@ h1 {
 }
 
 @keyframes telegram-glow {
-  0%, 100% { background-position: 0% 50%; box-shadow: 0 0 0.9rem rgba(47, 222, 169, 0.24), inset 0 0 1.2rem rgba(154, 255, 216, 0.12); }
-  50% { background-position: 100% 50%; box-shadow: 0 0 1.35rem rgba(65, 236, 188, 0.5), inset 0 0 1.5rem rgba(166, 255, 217, 0.2); }
+  0%, 100% { background-position: 0% 50%; box-shadow: 0 0 0.9rem rgba(255, 52, 155, 0.24), inset 0 0 1.2rem rgba(255, 170, 219, 0.12); }
+  50% { background-position: 100% 50%; box-shadow: 0 0 1.35rem rgba(255, 67, 163, 0.5), inset 0 0 1.5rem rgba(255, 182, 223, 0.2); }
 }
 
 @keyframes telegram-shine {
@@ -244,8 +244,8 @@ h1 {
 
   .backdrop::after {
     background:
-      linear-gradient(180deg, rgba(3, 16, 17, 0.04) 12%, rgba(4, 20, 20, 0.22) 38%, rgba(2, 15, 16, 0.52) 68%, rgba(2, 15, 16, 0.98) 100%),
-      linear-gradient(90deg, rgba(4, 20, 20, 0.52), transparent 65%);
+      linear-gradient(180deg, rgba(22, 5, 15, 0.04) 12%, rgba(28, 5, 20, 0.22) 38%, rgba(21, 3, 15, 0.52) 68%, rgba(21, 3, 15, 0.98) 100%),
+      linear-gradient(90deg, rgba(28, 5, 20, 0.52), transparent 65%);
   }
 
   .card {
@@ -273,8 +273,8 @@ h1 {
 
   .backdrop::after {
     background:
-      linear-gradient(180deg, rgba(3, 16, 17, 0.04) 12%, rgba(4, 20, 20, 0.35) 58%, #061614 90%),
-      linear-gradient(90deg, rgba(4, 20, 20, 0.52), transparent 65%);
+      linear-gradient(180deg, rgba(22, 5, 15, 0.04) 12%, rgba(28, 5, 20, 0.35) 58%, #200916 90%),
+      linear-gradient(90deg, rgba(28, 5, 20, 0.52), transparent 65%);
   }
 
   .card { padding-block: 0.75rem; }
