@@ -146,7 +146,7 @@ h1 {
   transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
 }
 
-.link:not(:disabled):hover, .link:focus-visible {
+.link:hover, .link:focus-visible {
   transform: translateY(-2px);
   border-color: rgba(169, 255, 216, 0.58);
   background: rgba(9, 109, 94, 0.46);
@@ -175,30 +175,15 @@ h1 {
 
 .link--telegram > * { position: relative; }
 
-.link--telegram:not(:disabled):hover, .link--telegram:focus-visible {
+.link--telegram:hover, .link--telegram:focus-visible {
   background: linear-gradient(110deg, rgba(3, 99, 80, 0.7), rgba(26, 142, 112, 0.62), rgba(3, 99, 80, 0.7));
   box-shadow: 0 0 1.4rem rgba(65, 236, 188, 0.52), inset 0 0 1.4rem rgba(166, 255, 217, 0.18);
 }
 
-button.link:disabled {
-  width: 100%;
-  appearance: none;
-  font: inherit;
-  text-align: left;
-  -webkit-text-fill-color: currentColor;
-  opacity: 1;
-  cursor: default;
-  animation: none;
-}
-
-button.link:disabled::before { display: none; }
-
-.availability {
+.link__arrow {
   margin-left: auto;
-  font-size: 0.74rem;
-  font-weight: 600;
+  font-size: 1.2rem;
   color: var(--accent);
-  text-align: right;
 }
 
 .link__label { display: grid; gap: 0.15rem; }
@@ -303,7 +288,6 @@ button.link:disabled::before { display: none; }
 
 @media (max-width: 360px) {
   .link__label strong { font-size: 0.875rem; }
-  .availability { font-size: 0.6875rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
